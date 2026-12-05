@@ -1,0 +1,11 @@
+# Build output
+build/
+build-*/
+
+# Editor / tool cache
+.cache/
+.vscode/*
+!.vscode/extensions.json
+
+# macOS
+.DS_Store
