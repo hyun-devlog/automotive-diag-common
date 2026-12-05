@@ -7,7 +7,7 @@ extern "C" {
 
 #define DIAG_COMMON_VERSION "0.1.0"
 
-const char* DiagCommon_GetVerion(void);
+const char* DiagCommon_GetVersion(void);
 
 #ifdef __cplusplus
 }

@@ -15,5 +15,12 @@ target_include_directories(diag_common PUBLIC include)
 target_compile_features(diag_common PUBLIC c_std_11)
 
 if(PROJECT_IS_TOP_LEVEL)
-    target_compile_options(diag_common PRIVATE -Wall -Wextra -Werror)
+    target_compile_options(diag_common PRIVATE 
+        -Wall 
+        -Wextra 
+        -Werror
+    )
+
+    enable_testing()        # ctest 사용할 수 있게 함
+    add_subdirectory(tests) # tests/CMakeLists.txt를 읽어서 빌드에 포함시킴
 endif()
