@@ -15,6 +15,7 @@ FetchContent_MakeAvailable(googletest)
 
 # 테스트 실행 파일
 add_executable(test_diag_common
+    fake_can.cpp
     test_diag_common.cpp
     test_isotp.cpp
     test_isotp_tx.cpp
