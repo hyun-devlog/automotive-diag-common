@@ -9,6 +9,7 @@ project(automotive_diag_common
 
 add_library(diag_common STATIC
     src/diag_common.c
+    src/isotp.c
 )
 
 target_include_directories(diag_common PUBLIC include)

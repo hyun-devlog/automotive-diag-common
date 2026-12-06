@@ -16,6 +16,7 @@ FetchContent_MakeAvailable(googletest)
 # 테스트 실행 파일
 add_executable(test_diag_common
     test_diag_common.cpp
+    test_isotp.cpp
 )
 
 # 실행 파일에 두 라이브러리를 연결
