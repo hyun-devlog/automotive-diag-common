@@ -19,6 +19,8 @@ add_executable(test_diag_common
     test_diag_common.cpp
     test_isotp.cpp
     test_isotp_tx.cpp
+    test_isotp_rx.cpp
+    test_isotp_loopback.cpp
 )
 
 # 실행 파일에 두 라이브러리를 연결
